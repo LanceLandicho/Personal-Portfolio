@@ -1,0 +1,118 @@
+<svg width="600" height="600" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="natureSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#60a5fa;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="grass" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#22c55e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#16a34a;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Sky -->
+  <rect width="600" height="450" fill="url(#natureSky)"/>
+  
+  <!-- Sun -->
+  <circle cx="480" cy="100" r="50" fill="#fbbf24" opacity="0.9"/>
+  <circle cx="480" cy="100" r="60" fill="#fbbf24" opacity="0.3"/>
+  
+  <!-- Clouds -->
+  <g fill="#ffffff" opacity="0.8">
+    <ellipse cx="120" cy="100" rx="50" ry="30"/>
+    <ellipse cx="150" cy="95" rx="45" ry="32"/>
+    <ellipse cx="180" cy="100" rx="40" ry="28"/>
+    
+    <ellipse cx="380" cy="150" rx="55" ry="32"/>
+    <ellipse cx="420" cy="145" rx="48" ry="35"/>
+    <ellipse cx="450" cy="150" rx="42" ry="30"/>
+  </g>
+  
+  <!-- Mountains background -->
+  <path d="M 0 350 L 150 200 L 300 280 L 450 180 L 600 300 L 600 450 L 0 450 Z" fill="#6366f1" opacity="0.3"/>
+  <path d="M 0 380 L 200 250 L 400 320 L 600 280 L 600 450 L 0 450 Z" fill="#6366f1" opacity="0.4"/>
+  
+  <!-- Hills -->
+  <ellipse cx="150" cy="450" rx="200" ry="100" fill="#10b981" opacity="0.7"/>
+  <ellipse cx="450" cy="470" rx="220" ry="110" fill="#059669" opacity="0.7"/>
+  
+  <!-- Grass ground -->
+  <rect x="0" y="450" width="600" height="150" fill="url(#grass)"/>
+  
+  <!-- Tree 1 (left) -->
+  <g transform="translate(100, 380)">
+    <rect x="-10" y="0" width="20" height="80" fill="#78350f"/>
+    <ellipse cx="0" cy="-20" rx="50" ry="55" fill="#15803d"/>
+    <ellipse cx="-20" cy="0" rx="45" ry="50" fill="#16a34a"/>
+    <ellipse cx="20" cy="0" rx="45" ry="50" fill="#16a34a"/>
+    <ellipse cx="0" cy="15" rx="40" ry="45" fill="#22c55e"/>
+  </g>
+  
+  <!-- Tree 2 (center) -->
+  <g transform="translate(300, 360)">
+    <rect x="-12" y="0" width="24" height="100" fill="#78350f"/>
+    <ellipse cx="0" cy="-30" rx="60" ry="65" fill="#15803d"/>
+    <ellipse cx="-25" cy="-5" rx="55" ry="60" fill="#16a34a"/>
+    <ellipse cx="25" cy="-5" rx="55" ry="60" fill="#16a34a"/>
+    <ellipse cx="0" cy="20" rx="50" ry="55" fill="#22c55e"/>
+  </g>
+  
+  <!-- Tree 3 (right) -->
+  <g transform="translate(500, 390)">
+    <rect x="-10" y="0" width="20" height="75" fill="#78350f"/>
+    <ellipse cx="0" cy="-15" rx="48" ry="52" fill="#15803d"/>
+    <ellipse cx="-22" cy="5" rx="42" ry="48" fill="#16a34a"/>
+    <ellipse cx="22" cy="5" rx="42" ry="48" fill="#16a34a"/>
+    <ellipse cx="0" cy="20" rx="38" ry="42" fill="#22c55e"/>
+  </g>
+  
+  <!-- Flowers -->
+  <g>
+    <!-- Flower 1 -->
+    <circle cx="80" cy="520" r="6" fill="#ef4444"/>
+    <circle cx="75" cy="515" r="5" fill="#fca5a5"/>
+    <circle cx="85" cy="515" r="5" fill="#fca5a5"/>
+    <circle cx="75" cy="525" r="5" fill="#fca5a5"/>
+    <circle cx="85" cy="525" r="5" fill="#fca5a5"/>
+    <line x1="80" y1="526" x2="80" y2="545" stroke="#16a34a" stroke-width="2"/>
+    
+    <!-- Flower 2 -->
+    <circle cx="420" cy="510" r="7" fill="#fbbf24"/>
+    <circle cx="413" cy="505" r="5.5" fill="#fde68a"/>
+    <circle cx="427" cy="505" r="5.5" fill="#fde68a"/>
+    <circle cx="413" cy="515" r="5.5" fill="#fde68a"/>
+    <circle cx="427" cy="515" r="5.5" fill="#fde68a"/>
+    <line x1="420" y1="517" x2="420" y2="538" stroke="#16a34a" stroke-width="2"/>
+    
+    <!-- Flower 3 -->
+    <circle cx="550" cy="530" r="5" fill="#a855f7"/>
+    <circle cx="545" cy="526" r="4" fill="#d8b4fe"/>
+    <circle cx="555" cy="526" r="4" fill="#d8b4fe"/>
+    <circle cx="545" cy="534" r="4" fill="#d8b4fe"/>
+    <circle cx="555" cy="534" r="4" fill="#d8b4fe"/>
+    <line x1="550" y1="535" x2="550" y2="550" stroke="#16a34a" stroke-width="2"/>
+  </g>
+  
+  <!-- Grass details -->
+  <g stroke="#15803d" stroke-width="2" opacity="0.6">
+    <line x1="50" y1="600" x2="52" y2="580"/>
+    <line x1="55" y1="600" x2="57" y2="585"/>
+    <line x1="150" y1="600" x2="152" y2="575"/>
+    <line x1="155" y1="600" x2="157" y2="580"/>
+    <line x1="250" y1="600" x2="252" y2="582"/>
+    <line x1="350" y1="600" x2="352" y2="578"/>
+    <line x1="355" y1="600" x2="357" y2="583"/>
+    <line x1="450" y1="600" x2="452" y2="580"/>
+    <line x1="540" y1="600" x2="542" y2="585"/>
+    <line x1="545" y1="600" x2="547" y2="580"/>
+  </g>
+  
+  <!-- Butterfly -->
+  <g transform="translate(220, 280)" opacity="0.8">
+    <ellipse cx="-8" cy="0" rx="12" ry="15" fill="#f59e0b" stroke="#92400e" stroke-width="1"/>
+    <ellipse cx="8" cy="0" rx="12" ry="15" fill="#fbbf24" stroke="#92400e" stroke-width="1"/>
+    <ellipse cx="-8" cy="-8" rx="10" ry="12" fill="#fbbf24" stroke="#92400e" stroke-width="1"/>
+    <ellipse cx="8" cy="-8" rx="10" ry="12" fill="#fde68a" stroke="#92400e" stroke-width="1"/>
+    <line x1="0" y1="-5" x2="0" y2="5" stroke="#78350f" stroke-width="2"/>
+  </g>
+</svg>

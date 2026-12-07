@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lance Landicho - Portfolio">
+    <title>Lance Landicho | Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-content">
+            <!-- Navigation Links -->
+            <nav class="sidebar-nav">
+                <a href="#home" class="sidebar-link active">About</a>
+                <a href="#skills" class="sidebar-link">Stack</a>
+                <a href="#projects" class="sidebar-link">Projects</a>
+                <a href="#achievements" class="sidebar-link">Certifications</a>
+            </nav>
+
+            <!-- Contact Info -->
+            <div class="sidebar-contact">
+                <p class="sidebar-contact-text">For work, collabs & everything else, reach me at:</p>
+                <a href="mailto:llandicho99@gmail.com" class="sidebar-email">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                        <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                    <span>llandicho99@gmail.com</span>
+                </a>
+                <div class="sidebar-socials">
+                    <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="sidebar-social-link github" aria-label="GitHub">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                        </svg>
+                    </a>
+                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="sidebar-social-link linkedin" aria-label="LinkedIn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Mobile Menu Toggle -->
+    <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-background">
+                <div class="gradient-orb orb-1"></div>
+                <div class="gradient-orb orb-2"></div>
+                <div class="grid-pattern"></div>
+            </div>
+            
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <span class="hero-eyebrow">IT STUDENT &amp; WEB DEVELOPER</span>
+                        <h1 class="hero-name">Lance Landicho</h1>
+                        <p class="hero-role">Software &amp; Web Developer</p>
+                        <p class="hero-description">
+                            I'm passionate about software development, web technologies, 
+                            system design, and creating digital experiences that solve real-world problems.
+                        </p>
+                        <div class="hero-actions">
+                            <a href="assets/resume.pdf" target="_blank" rel="noopener noreferrer" class="btn-pill btn-pill-dark">VIEW RESUME</a>
+                            <a href="#projects" class="btn-pill btn-pill-outline">VIEW PROJECTS</a>
+                        </div>
+                    </div>
+                    <div class="hero-image-wrapper">
+                        <img src="assets/lance2.png" alt="Lance Landicho" class="hero-profile-image">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills" id="skills">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Tech Stack &amp; Tools</h2>
+                </div>
+
+                <div class="tech-stack-grid">
+                    <!-- Row 1: Core Languages -->
+                    <div class="tech-item">
+                        <div class="tech-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML" loading="lazy">
+                        </div>
+                        <span class="tech-name">HTML</span>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS" loading="lazy">
+                        </div>
+                        <span class="tech-name">CSS</span>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" loading="lazy">
+                        </div>
+                        <span class="tech-name">JavaScript</span>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" loading="lazy">
+                        </div>
+                        <span class="tech-name">Python</span>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg" alt="Python (Flask)" loading="lazy">
+                        </div>
+                        <span class="tech-name">Python (Flask)</span>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" loading="lazy">
+                        </div>
+                        <span class="tech-name">Java</span>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" alt="C#" loading="lazy">
+                        </div>
+                        <span class="tech-name">C#</span>
+                    </div>
+
+                    <!-- Row 2: Frameworks, Databases & Cloud -->
+                    <div class="tech-item">
+                        <div class="tech-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt="PHP" loading="lazy">
+                        </div>
+                        <span class="tech-name">PHP</span>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" loading="lazy">
+                        </div>
+                        <span class="tech-name">Bootstrap</span>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React" loading="lazy">
+                        </div>
+                        <span class="tech-name">React</span>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" loading="lazy">
+                        </div>
+                        <span class="tech-name">MySQL</span>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" loading="lazy">
+                        </div>
+                        <span class="tech-name">PostgreSQL</span>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" alt="MongoDB" loading="lazy">
+                        </div>
+                        <span class="tech-name">MongoDB</span>
+                    </div>
+
+                    <!-- Row 3: Backend, Hosting & Analytics -->
+                    <div class="tech-item">
+                        <div class="tech-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" alt="Firebase" loading="lazy">
+                        </div>
+                        <span class="tech-name">Firebase</span>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" alt="Supabase" loading="lazy">
+                        </div>
+                        <span class="tech-name">Supabase</span>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg" alt="Vercel" loading="lazy">
+                        </div>
+                        <span class="tech-name">Vercel</span>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" loading="lazy">
+                        </div>
+                        <span class="tech-name">GitHub</span>
+                    </div>
+
+                    <!-- Row 4: Design -->
+                    <div class="tech-item">
+                        <div class="tech-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" alt="Canva" loading="lazy">
+                        </div>
+                        <span class="tech-name">Canva</span>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" alt="Figma" loading="lazy">
+                        </div>
+                        <span class="tech-name">Figma</span>
+                    </div>
+
+                    <!-- Row 5: Adobe & Office -->
+                    <div class="tech-item">
+                        <div class="tech-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/photoshop/photoshop-original.svg" alt="Photoshop" loading="lazy">
+                        </div>
+                        <span class="tech-name">Photoshop</span>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/premierepro/premierepro-original.svg" alt="Premiere" loading="lazy">
+                        </div>
+                        <span class="tech-name">Premiere</span>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/illustrator/illustrator-original.svg" alt="Illustrator" loading="lazy">
+                        </div>
+                        <span class="tech-name">Illustrator</span>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-logo">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <rect x="3" y="3" width="8.5" height="8.5" fill="#F25022"/>
+                                <rect x="12.5" y="3" width="8.5" height="8.5" fill="#7FBA00"/>
+                                <rect x="3" y="12.5" width="8.5" height="8.5" fill="#00A4EF"/>
+                                <rect x="12.5" y="12.5" width="8.5" height="8.5" fill="#FFB900"/>
+                            </svg>
+                        </div>
+                        <span class="tech-name">Microsoft Office</span>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-logo">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <rect x="7" y="3" width="14" height="18" rx="2" fill="#185C37"/>
+                                <rect x="7" y="3" width="14" height="9" rx="2" fill="#21A366"/>
+                                <rect x="3" y="6" width="10" height="12" rx="1.5" fill="#107C41"/>
+                                <path d="M6 9.5l4 5m0-5l-4 5" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <span class="tech-name">Excel</span>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-logo">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <circle cx="13.5" cy="12" r="8" fill="#D24726"/>
+                                <path d="M13.5 4a8 8 0 0 1 8 8h-8V4z" fill="#F3704B"/>
+                                <rect x="3" y="6" width="10" height="12" rx="1.5" fill="#C43E1C"/>
+                                <path d="M6.5 14.5v-5h2a1.5 1.5 0 0 1 0 3h-2" stroke="#FFFFFF" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <span class="tech-name">PowerPoint</span>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-logo">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <rect x="7" y="3" width="14" height="18" rx="2" fill="#185ABD"/>
+                                <rect x="7" y="3" width="14" height="6" rx="2" fill="#41A5EE"/>
+                                <rect x="3" y="6" width="10" height="12" rx="1.5" fill="#103F91"/>
+                                <path d="M5.5 9.5l1.2 5 1.3-3.5 1.3 3.5 1.2-5" stroke="#FFFFFF" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <span class="tech-name">Word</span>
+                    </div>
+
+                    <!-- Row 6: Cloud Storage & Google Workspace -->
+                    <div class="tech-item">
+                        <div class="tech-logo">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7.5 18h10a4 4 0 0 0 .8-7.9A5.5 5.5 0 0 0 7.7 8.8 4.2 4.2 0 0 0 7.5 18z" fill="#0078D4"/>
+                                <path d="M12.5 18h5a4 4 0 0 0 .8-7.9A4.5 4.5 0 0 0 12 12.5" fill="#28A8EA"/>
+                            </svg>
+                        </div>
+                        <span class="tech-name">OneDrive</span>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/google/google-original.svg" alt="Google Workspace" loading="lazy">
+                        </div>
+                        <span class="tech-name">Google Workspace</span>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-logo">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M8.5 4h7l6 10.5h-7L8.5 4z" fill="#FBBC04"/>
+                                <path d="M2.5 14.5L8.5 4l3.5 6-6 10.5-3.5-6z" fill="#0F9D58"/>
+                                <path d="M6 20.5h12l3.5-6h-12L6 20.5z" fill="#4285F4"/>
+                            </svg>
+                        </div>
+                        <span class="tech-name">Drive</span>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-logo">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M6 2h9l5 5v15a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z" fill="#4285F4"/>
+                                <path d="M15 2l5 5h-5V2z" fill="#A1C2FA"/>
+                                <path d="M8 11h8M8 14.5h8M8 18h5" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <span class="tech-name">Docs</span>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/chrome/chrome-original.svg" alt="Chrome" loading="lazy">
+                        </div>
+                        <span class="tech-name">Chrome</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects" id="projects">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Projects</h2>
+                </div>
+
+                <!-- 3D Project Card Carousel -->
+                <div class="projects-3d">
+                    <!-- Project 1: WEEZERS -->
+                    <div class="project-card-3d left" data-index="0">
+                        <div class="card-inner">
+                            <div class="project-image">
+                                <img src="assets/project-weezers.jpg" alt="WEEZERS Project">
+                            </div>
+                            <div class="project-content">
+                                <h3 class="project-title">WEEZERS</h3>
+                                <p class="project-description">
+                                    A secondhand e-commerce marketplace with AI-driven support features.
+                                </p>
+                                <div class="project-tech">
+                                    <span class="tech-tag">HTML</span>
+                                    <span class="tech-tag">CSS</span>
+                                    <span class="tech-tag">JavaScript</span>
+                                    <span class="tech-tag">React</span>
+                                    <span class="tech-tag">AI</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: TALA -->
+                    <div class="project-card-3d active" data-index="1">
+                        <div class="card-inner">
+                            <div class="project-image">
+                                <img src="assets/project-tala.jpg" alt="TALA Project">
+                            </div>
+                            <div class="project-content">
+                                <h3 class="project-title">TALA</h3>
+                                <p class="project-description">
+                                    A web-based patient record management system with batch migration for the Rural Health Unit of Paete, Laguna.
+                                </p>
+                                <div class="project-tech">
+                                    <span class="tech-tag">Web Dev</span>
+                                    <span class="tech-tag">Batch Migration</span>
+                                    <span class="tech-tag">Database</span>
+                                    <span class="tech-tag">Healthcare</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: PILOT SYSTEM -->
+                    <div class="project-card-3d right" data-index="2">
+                        <div class="card-inner">
+                            <div class="project-image">
+                                <img src="assets/project-pilot.jpg" alt="PILOT SYSTEM Project">
+                            </div>
+                            <div class="project-content">
+                                <h3 class="project-title">PILOT SYSTEM</h3>
+                                <p class="project-description">
+                                    System for pilot-related services, scheduling, and transactions.
+                                </p>
+                                <div class="project-tech">
+                                    <span class="tech-tag">Django</span>
+                                    <span class="tech-tag">MySQL</span>
+                                    <span class="tech-tag">JavaScript</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section class="achievements" id="achievements">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Certifications & Credentials</h2>
+                </div>
+
+                <div class="achievements-grid">
+                    <div class="achievement-card">
+                        <div class="achievement-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/>
+                                <path d="m9 12 2 2 4-4"/>
+                            </svg>
+                        </div>
+                        <div class="achievement-content">
+                            <h3 class="achievement-title">CERTIPORT - HTML and CSS</h3>
+                            <p class="achievement-description">
+                                Completed certification exam for IT Specialist - HTML and CSS
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="site-footer">
+            <div class="container">
+                <p>&copy; 2026 Lance Landicho. All rights reserved.</p>
+            </div>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

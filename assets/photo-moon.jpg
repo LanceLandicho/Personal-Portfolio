@@ -1,0 +1,83 @@
+<svg width="600" height="600" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="moonGlow" cx="50%" cy="50%">
+      <stop offset="0%" style="stop-color:#fef3c7;stop-opacity:1" />
+      <stop offset="40%" style="stop-color:#e0e7ff;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#1e1b4b;stop-opacity:0" />
+    </radialGradient>
+    <radialGradient id="moon" cx="40%" cy="40%">
+      <stop offset="0%" style="stop-color:#fefce8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d1d5db;stop-opacity:1" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Night sky -->
+  <rect width="600" height="600" fill="#0f172a"/>
+  
+  <!-- Stars -->
+  <circle cx="50" cy="80" r="2" fill="#ffffff"/>
+  <circle cx="120" cy="60" r="1.5" fill="#ffffff"/>
+  <circle cx="180" cy="100" r="2" fill="#ffffff"/>
+  <circle cx="250" cy="50" r="1" fill="#ffffff"/>
+  <circle cx="320" cy="90" r="2" fill="#ffffff"/>
+  <circle cx="400" cy="70" r="1.5" fill="#ffffff"/>
+  <circle cx="480" cy="110" r="2" fill="#ffffff"/>
+  <circle cx="530" cy="60" r="1" fill="#ffffff"/>
+  <circle cx="90" cy="150" r="1.5" fill="#ffffff"/>
+  <circle cx="420" cy="140" r="2" fill="#ffffff"/>
+  <circle cx="150" cy="180" r="1" fill="#ffffff"/>
+  <circle cx="500" cy="170" r="1.5" fill="#ffffff"/>
+  <circle cx="70" cy="250" r="2" fill="#ffffff"/>
+  <circle cx="350" cy="200" r="1" fill="#ffffff"/>
+  <circle cx="540" cy="240" r="1.5" fill="#ffffff"/>
+  <circle cx="200" cy="280" r="2" fill="#ffffff"/>
+  <circle cx="460" cy="290" r="1" fill="#ffffff"/>
+  <circle cx="100" cy="350" r="1.5" fill="#ffffff"/>
+  <circle cx="550" cy="340" r="2" fill="#ffffff"/>
+  <circle cx="280" cy="380" r="1" fill="#ffffff"/>
+  
+  <!-- Twinkling stars (larger) -->
+  <g opacity="0.8">
+    <circle cx="140" cy="120" r="3" fill="#ffffff">
+      <animate attributeName="opacity" values="0.8;1;0.8" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="380" cy="150" r="3" fill="#ffffff">
+      <animate attributeName="opacity" values="1;0.7;1" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="480" cy="200" r="3" fill="#ffffff">
+      <animate attributeName="opacity" values="0.7;1;0.7" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <!-- Moon glow -->
+  <circle cx="300" cy="300" r="180" fill="url(#moonGlow)"/>
+  
+  <!-- Moon -->
+  <circle cx="300" cy="300" r="120" fill="url(#moon)"/>
+  
+  <!-- Moon craters -->
+  <circle cx="270" cy="280" r="18" fill="#a1a1aa" opacity="0.3"/>
+  <circle cx="330" cy="290" r="25" fill="#a1a1aa" opacity="0.25"/>
+  <circle cx="290" cy="330" r="15" fill="#a1a1aa" opacity="0.3"/>
+  <circle cx="340" cy="320" r="12" fill="#a1a1aa" opacity="0.35"/>
+  <circle cx="260" cy="320" r="20" fill="#a1a1aa" opacity="0.25"/>
+  <circle cx="320" cy="260" r="10" fill="#a1a1aa" opacity="0.3"/>
+  
+  <!-- Smaller craters -->
+  <circle cx="285" cy="265" r="8" fill="#71717a" opacity="0.2"/>
+  <circle cx="345" cy="305" r="7" fill="#71717a" opacity="0.25"/>
+  <circle cx="310" cy="345" r="9" fill="#71717a" opacity="0.2"/>
+  <circle cx="255" cy="300" r="6" fill="#71717a" opacity="0.25"/>
+  
+  <!-- Mountain silhouette at bottom -->
+  <path d="M 0 500 L 150 400 L 250 450 L 350 380 L 450 440 L 600 420 L 600 600 L 0 600 Z" fill="#1e1b4b"/>
+  <path d="M 0 520 L 100 470 L 200 500 L 300 450 L 400 480 L 500 460 L 600 490 L 600 600 L 0 600 Z" fill="#0f172a"/>
+  
+  <!-- Clouds -->
+  <g opacity="0.15" fill="#e0e7ff">
+    <ellipse cx="100" cy="450" rx="60" ry="20"/>
+    <ellipse cx="130" cy="445" rx="50" ry="22"/>
+    <ellipse cx="450" cy="480" rx="70" ry="25"/>
+    <ellipse cx="490" cy="475" rx="55" ry="20"/>
+  </g>
+</svg>
